@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yash QueryX — Data Analytics and Software Development</title>
+  <desc id="desc">Minimal dark developer banner with a blue data-inspired grid and the Yash QueryX wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d18"/>
+      <stop offset="1" stop-color="#111c32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#64748b" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1500" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1270" cy="80" r="190" fill="#2563eb" opacity=".10"/>
+  <circle cx="1370" cy="300" r="160" fill="#38bdf8" opacity=".08"/>
+  <path d="M1010 275L1090 215L1160 245L1240 145L1315 180L1410 85" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+  <g fill="#38bdf8">
+    <circle cx="1090" cy="215" r="6"/><circle cx="1160" cy="245" r="6"/><circle cx="1240" cy="145" r="6"/><circle cx="1315" cy="180" r="6"/><circle cx="1410" cy="85" r="6"/>
+  </g>
+  <text x="105" y="150" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="750" letter-spacing="-2">Yash QueryX</text>
+  <rect x="108" y="181" width="112" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="108" y="235" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" letter-spacing="2">DATA ANALYTICS  ·  SOFTWARE DEVELOPMENT</text>
+  <text x="108" y="285" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Learn deeply. Build practically. Improve continuously.</text>
+</svg>
