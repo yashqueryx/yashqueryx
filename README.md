@@ -1,3 +1,5 @@
+![Yash QueryX — Data Analytics and Software Development](assets/profile-banner.svg)
+
 <!-- PROFILE README — yashqueryx -->
 
 <div align="center">
