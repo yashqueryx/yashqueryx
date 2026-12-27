@@ -47,7 +47,7 @@ I’m building a strong foundation first, then turning each concept into practic
 
 ## 📌 Featured Work
 
-My project repositories are kept **private by default**. This profile repository is public only to display my developer profile. Selected public projects and write-ups may be added here when ready.
+I keep my project repositories **private unless I explicitly choose to publish a project**. This profile repository is public only to display my developer profile. Selected public projects and write-ups may be added here when ready.
 
 ## 🤝 Connect
 
